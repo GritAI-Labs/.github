@@ -3,7 +3,7 @@
 ### Production-shaped AI engineering — systems that ship, not demos.
 
 Multi-agent orchestration · retrieval · fine-tuning · local/edge AI · multimodal. Every project below is a
-clean, runnable repo with an **architecture diagram**, a **live demo**, and an **honest write-up of the
+clean, runnable repo with an **architecture diagram**, a **runnable example**, and an **honest write-up of the
 engineering decisions** — including what broke and how it was fixed. The emphasis is on *systems*, not just
 a model in the middle.
 
